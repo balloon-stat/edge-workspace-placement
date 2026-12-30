@@ -41,6 +41,8 @@ If you move the folder later, run `Create-Shortcut.bat` again so the shortcut po
 
 MIT License. See [LICENSE](LICENSE).
 
+Developed with Muse.
+
 ## 日本語
 
 edge-workspace-placementは、Microsoft Edgeの2つのワークスペースを開き、それぞれ決められたディスプレイへ配置するPowerShellスクリプトです。
